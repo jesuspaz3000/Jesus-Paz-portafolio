@@ -25,7 +25,6 @@ export interface Project {
     logoFullSize?: boolean;
     demoTooltip?: string;
     githubTooltip?: string;
-    credentialsRequest?: boolean;
     videoUrl?: string;
     screenshots?: ProjectScreenshot[];
     /** Claves de TECH_ICON_MAP (ver ProjectDetail.tsx) con las tecnologías reales usadas. */
@@ -71,6 +70,62 @@ export const projects: Project[] = [
         hasDetailPage: false,
     },
     {
+        slug: "shopify-multistore-erp",
+        name: "ERP Multitienda para Shopify",
+        type: "full-stack",
+        category: "Full stack",
+        description: "ERP multiempresa para administrar varias tiendas Shopify desde un solo dashboard: catálogo, inventario por bodega, usuarios y permisos.",
+        longDescription: [
+            "ERP multitenant en desarrollo que permite a una empresa conectar varias tiendas de Shopify y administrarlas desde un único panel.",
+            "Al conectar una tienda se toman sus datos directamente de Shopify y se pueden importar sus bodegas, productos con variantes e imágenes, y stock. El catálogo se gestiona con un editor de productos y variantes al estilo Shopify.",
+            "Es un monorepo con API en NestJS, web en Next.js y un paquete de contratos compartido con esquemas Zod, para que ambos lados usen los mismos tipos y validaciones.",
+        ],
+        highlights: [
+            "Arquitectura multiempresa: cada petición valida la pertenencia del usuario a la empresa, su rol y las tiendas a las que tiene acceso.",
+            "Integración con el Admin API GraphQL de Shopify, con credenciales cifradas y renovación del token.",
+            "Importación de ubicaciones, productos, variantes, imágenes y stock desde Shopify.",
+            "Inventario por bodega con kardex y ajustes todo o nada, con control de cambios concurrentes.",
+            "Autenticación por sesiones con el token hasheado en base de datos, rate limiting y permisos por rol.",
+            "Esquema en PostgreSQL con migraciones versionadas en Drizzle ORM y documentación de la API con Swagger.",
+        ],
+        tags: ["Next.js", "NestJS", "Shopify API"],
+        techStack: ["nextjs", "react", "mui", "nestjs", "postgres", "docker"],
+        metric: "En desarrollo: Multitenant & Shopify GraphQL",
+        gradient: "#0b2a1f",
+        githubUrl: "https://github.com/jesuspaz3000/shopify-multistore-erp",
+        logo: "/logo/logo-shopify-erp.svg",
+        logoFullSize: true,
+        noGrid: true,
+    },
+    {
+        slug: "chambapro",
+        name: "ChambaPro: Bolsa de Trabajo de Construcción",
+        type: "full-stack",
+        category: "Full stack",
+        description: "Plataforma que conecta a quienes tienen una obra con maestros, operarios, ayudantes y profesionales de la construcción en el Perú.",
+        longDescription: [
+            "ChambaPro es una bolsa de trabajo de construcción en desarrollo, con lanzamiento pensado para Camaná (Arequipa). Quien tiene una obra publica que necesita personal y los trabajadores publican que están disponibles.",
+            "Cada trabajador arma un perfil guiado, un \"CV sin papeles\" con fotos de sus trabajos. Las ubicaciones usan los códigos UBIGEO del INEI y el contacto se da por WhatsApp o dejando los datos al anunciante.",
+            "Es un monorepo con API en NestJS, web en Next.js y contratos compartidos con Zod.",
+        ],
+        highlights: [
+            "Avisos \"Se necesita\" y \"Disponible\" con modalidades de pago, vencimiento a los 30 días y renovación.",
+            "Directorio de trabajadores con filtros por oficio, ubicación, experiencia, herramientas y fotos.",
+            "Privacidad: el celular no viaja con el aviso ni el perfil; se solicita con sesión y con un límite diario.",
+            "Compresión de fotos en el navegador, que además descarta la ubicación GPS, y verificación del tipo real por bytes en la API.",
+            "Ingreso con celular o correo, sesiones en cookie HttpOnly y recuperación de contraseña por correo.",
+            "Panel administrativo con roles para moderar avisos y gestionar usuarios.",
+        ],
+        tags: ["Next.js", "NestJS", "PostgreSQL"],
+        techStack: ["nextjs", "react", "mui", "nestjs", "postgres", "docker"],
+        metric: "En desarrollo: Marketplace laboral & Moderación",
+        gradient: "#14191E",
+        githubUrl: "https://github.com/jesuspaz3000/jobs-platform",
+        logo: "/logo/logo-chambapro.svg",
+        logoFullSize: true,
+        noGrid: true,
+    },
+    {
         slug: "gestion-veterinaria",
         name: "Sistema de Gestión de Veterinarias",
         type: "full-stack",
@@ -94,9 +149,6 @@ export const projects: Project[] = [
         metric: "Desarrollo Full-Stack & Control de Roles (RBAC)",
         gradient: "#ffffff",
         githubUrl: "https://github.com/jesuspaz3000/veterinary-clinic.git",
-        demoUrl: "https://veterinaria.yisusdynamics.cloud/",
-        demoTooltip: "Solicitar credenciales para acceder a la demo",
-        credentialsRequest: true,
         logo: "/logo/logo-gestion-veterinaria.png",
         noGrid: true,
         logoFullSize: true,
@@ -170,9 +222,6 @@ export const projects: Project[] = [
         metric: "Full-Stack: JWT, PostgreSQL & Redis",
         gradient: "#ffffff",
         githubUrl: "https://github.com/jesuspaz3000/fullstack-ecommerce-app.git",
-        demoUrl: "https://tienda.yisusdynamics.cloud/",
-        demoTooltip: "Solicitar credenciales para acceder a la demo",
-        credentialsRequest: true,
         logo: "/logo/logo-jhemar.png",
         logoFullSize: true,
         noGrid: true,

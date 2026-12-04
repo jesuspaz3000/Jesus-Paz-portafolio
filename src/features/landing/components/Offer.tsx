@@ -31,7 +31,7 @@ const services = [
     },
     {
         title: "Desarrollo Full Stack",
-        description: "Implementación de aplicaciones con Next.js en frontend y Spring Boot en backend, incluyendo roles, permisos, CRUDs y reglas de negocio.",
+        description: "Implementación de aplicaciones con Next.js en frontend y Spring Boot o NestJS en backend, incluyendo roles, permisos, CRUDs y reglas de negocio.",
         icon: CodeIcon,
         size: { xs: 12, sm: 6, md: 3 },
     },

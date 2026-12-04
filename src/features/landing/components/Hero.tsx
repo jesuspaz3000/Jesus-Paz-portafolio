@@ -3,7 +3,7 @@
 import StarIcon from "@mui/icons-material/Star";
 import { Box, Button, Grid, Tooltip, Typography } from "@mui/material";
 import Image from "next/image";
-import { DockerIcon, GitIcon, NextJsIcon, PostgresIcon, RedisIcon, SpringBootIcon, ReactIcon } from "@/assets/icons";
+import { DockerIcon, GitIcon, NestJSIcon, NextJsIcon, PostgresIcon, RedisIcon, SpringBootIcon, ReactIcon } from "@/assets/icons";
 import { motion } from "framer-motion";
 import SectionChip from "@/shared/components/SectionChip";
 import { tooltipStyles } from "@/shared/mui/MyWorkSx";
@@ -18,6 +18,7 @@ const stackIcons = [
     { name: "React.js", icon: ReactIcon },
     { name: "Next.js", icon: NextJsIcon },
     { name: "Spring Boot", icon: SpringBootIcon },
+    { name: "NestJS", icon: NestJSIcon },
     { name: "PostgreSQL", icon: PostgresIcon },
     { name: "Redis", icon: RedisIcon },
     { name: "Docker", icon: DockerIcon },
@@ -116,7 +117,7 @@ export default function Hero() {
 
                     <motion.div variants={itemVariants}>
                         <Typography sx={{ fontSize: { xs: 16, md: 18 }, lineHeight: 1.8, color: "secondary.main", maxWidth: 680 }}>
-                            Desarrollador Web Full Stack con experiencia en el desarrollo de interfaces responsivas y funcionales con React y Next.js. Experiencia en backend con Spring Boot y enfoque en código limpio, mantenible y escalable.
+                            Desarrollador Web Full Stack con experiencia en el desarrollo de interfaces responsivas y funcionales con React y Next.js. Experiencia en backend con Spring Boot y NestJS, y enfoque en código limpio, mantenible y escalable.
                         </Typography>
                     </motion.div>
 

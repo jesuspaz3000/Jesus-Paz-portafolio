@@ -36,7 +36,7 @@ export default function Footer() {
                             Jesús Miguel Paz Llave
                         </Typography>
                         <Typography sx={{ color: "secondary.main", maxWidth: 420, lineHeight: 1.8, mx: { xs: "auto", md: 0 } }}>
-                            Desarrollador Web Full Stack enfocado en interfaces responsivas, backend con Spring Boot y código limpio, mantenible y escalable.
+                            Desarrollador Web Full Stack enfocado en interfaces responsivas, backend con Spring Boot y NestJS, y código limpio, mantenible y escalable.
                         </Typography>
                     </Box>
                     <Box sx={{ display: "flex", flexDirection: "column", alignItems: { xs: "center", md: "flex-start" } }}>

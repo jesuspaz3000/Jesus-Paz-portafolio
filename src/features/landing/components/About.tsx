@@ -132,7 +132,7 @@ export default function About() {
                         He trabajado en sistemas de gestión, tracking de turismo, plataformas administrativas y aplicaciones full stack con autenticación, roles, CRUDs y validaciones de negocio.
                     </Typography>
                     <Typography sx={{ mb: 4, fontSize: { xs: 16, md: 18 }, lineHeight: 1.8, color: "secondary.main" }}>
-                        Mi stack incluye Next.js, Vue.js, React, Material UI, Java, Spring Boot, PostgreSQL, Redis, Docker, Git y REST APIs. Me enfoco en código limpio, mantenible y escalable.
+                        Mi stack incluye Next.js, Vue.js, React, Material UI, Java, Spring Boot, NestJS, PostgreSQL, Redis, Docker, Git y REST APIs. Me enfoco en código limpio, mantenible y escalable.
                     </Typography>
                     <Grid container spacing={2.5}>
                         {stats.map(({ value, label }) => (

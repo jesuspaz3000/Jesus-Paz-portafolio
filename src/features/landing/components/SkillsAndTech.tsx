@@ -10,6 +10,7 @@ import {
     GithubIcon,
     JavaIcon,
     JavaScriptIcon,
+    NestJSIcon,
     NextJsIcon,
     PostgresIcon,
     PostmanIcon,
@@ -51,6 +52,7 @@ const skillCategories: SkillCategory[] = [
         skills: [
             { icon: <JavaIcon width={24} height={24} />, name: "Java" },
             { icon: <SpringBootIcon width={24} height={24} />, name: "Spring Boot" },
+            { icon: <NestJSIcon width={24} height={24} />, name: "NestJS" },
             { icon: <PostgresIcon width={24} height={24} />, name: "PostgreSQL" },
             { icon: <RedisIcon width={24} height={24} />, name: "Redis" },
         ],

@@ -13,7 +13,7 @@ const roboto = Roboto({
 
 export const metadata: Metadata = {
   title: "Jesús Paz | Portfolio - Fullstack Developer",
-  description: "Portafolio profesional de Jesús Paz, Desarrollador Fullstack con experiencia sólida en Java (Spring Boot) y JavaScript/TypeScript (React, Next.js, Express, Node.js).",
+  description: "Portafolio profesional de Jesús Paz, Desarrollador Fullstack con experiencia sólida en Java (Spring Boot) y JavaScript/TypeScript (React, Next.js, NestJS, Express, Node.js).",
   keywords: [
     "Jesús Paz",
     "Jesús Paz Portfolio",
@@ -24,6 +24,7 @@ export const metadata: Metadata = {
     "Backend Developer",
     "Spring Boot",
     "Java",
+    "NestJS",
     "Express",
     "Node.js",
     "React",
@@ -40,7 +41,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "Jesús Paz | Portfolio - Fullstack Developer",
-    description: "Portafolio profesional de Jesús Paz, Desarrollador Fullstack con experiencia en Spring Boot, Express y React.",
+    description: "Portafolio profesional de Jesús Paz, Desarrollador Fullstack con experiencia en Spring Boot, NestJS, Express y React.",
     url: "https://yisusdynamics.cloud",
     siteName: "Jesús Paz Portfolio",
     locale: "es_PE",

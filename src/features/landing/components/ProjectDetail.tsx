@@ -8,7 +8,6 @@ import ArrowForwardIcon from "@mui/icons-material/ArrowForward";
 import LaunchIcon from "@mui/icons-material/Launch";
 import GitHubIcon from "@mui/icons-material/GitHub";
 import LockIcon from "@mui/icons-material/Lock";
-import VpnKeyIcon from "@mui/icons-material/VpnKey";
 import CheckCircleRoundedIcon from "@mui/icons-material/CheckCircleRounded";
 import PlayCircleOutlineRoundedIcon from "@mui/icons-material/PlayCircleOutlineRounded";
 import PhotoCameraBackOutlinedIcon from "@mui/icons-material/PhotoCameraBackOutlined";
@@ -40,6 +39,7 @@ import {
     GitIcon,
     GithubIcon,
     JavaIcon,
+    NestJSIcon,
     NextJsIcon,
     PostgresIcon,
     PostmanIcon,
@@ -76,6 +76,7 @@ const TECH_ICON_MAP: Record<string, { icon: typeof ReactIcon; label: string }> =
     mui: { icon: MaterialUIIcon, label: "Material UI" },
     java: { icon: JavaIcon, label: "Java" },
     springboot: { icon: SpringBootIcon, label: "Spring Boot" },
+    nestjs: { icon: NestJSIcon, label: "NestJS" },
     postgres: { icon: PostgresIcon, label: "PostgreSQL" },
     redis: { icon: RedisIcon, label: "Redis" },
     docker: { icon: DockerIcon, label: "Docker" },
@@ -199,22 +200,6 @@ export default function ProjectDetail({ project }: ProjectDetailProps) {
                                     ))}
                                 </Box>
                             </motion.div>
-
-                            {project.credentialsRequest && (
-                                <motion.div variants={fadeInUp}>
-                                    <Box sx={{ display: "flex", flexDirection: "column", gap: 0.5, mb: 3 }}>
-                                        <Box sx={{ display: "flex", alignItems: "center", gap: 0.75, color: "#63ff5b" }}>
-                                            <VpnKeyIcon sx={{ fontSize: 18 }} />
-                                            <Typography sx={{ fontSize: 16, fontWeight: 700, color: "primary.main" }}>
-                                                Acceso Demo:
-                                            </Typography>
-                                        </Box>
-                                        <Typography sx={{ color: "secondary.main", fontSize: 14, lineHeight: 1.6, fontStyle: "italic" }}>
-                                            Demo disponible bajo solicitud. Contáctame para obtener las credenciales de acceso.
-                                        </Typography>
-                                    </Box>
-                                </motion.div>
-                            )}
 
                             {!project.isPrivate && (project.demoUrl || project.githubUrl) && (
                                 <motion.div variants={fadeInUp}>

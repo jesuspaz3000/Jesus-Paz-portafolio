@@ -4,7 +4,6 @@ import GitHubIcon from "@mui/icons-material/GitHub";
 import LaunchIcon from "@mui/icons-material/Launch";
 import AutoAwesomeIcon from "@mui/icons-material/AutoAwesome";
 import LockIcon from "@mui/icons-material/Lock";
-import VpnKeyIcon from "@mui/icons-material/VpnKey";
 import ArrowForwardIcon from "@mui/icons-material/ArrowForward";
 import { Box, Tooltip, Typography } from "@mui/material";
 import Image from "next/image";
@@ -195,22 +194,18 @@ export default function MyWork() {
                                             </Box>
                                         ) : (
                                             <Box sx={{ display: "flex", gap: 1, position: "relative", zIndex: 1 }}>
-                                                <Tooltip
-                                                    title={project.demoTooltip || (project.demoUrl ? "Ver demo en vivo" : "Demo no disponible")}
-                                                    placement="top"
-                                                    arrow
-                                                    slotProps={tooltipStyles}
-                                                >
-                                                    {project.demoUrl ? (
+                                                {project.demoUrl && (
+                                                    <Tooltip
+                                                        title={project.demoTooltip || "Ver demo en vivo"}
+                                                        placement="top"
+                                                        arrow
+                                                        slotProps={tooltipStyles}
+                                                    >
                                                         <Box component="a" href={project.demoUrl} target="_blank" rel="noopener noreferrer" sx={{ width: 36, height: 36, borderRadius: 2, display: "grid", placeItems: "center", color: "primary.main", backgroundColor: "rgba(0, 0, 0, 0.38)", border: "1px solid rgba(255, 255, 255, 0.08)", transition: "color 0.2s ease, border-color 0.2s ease", "&:hover": { color: "#63ff5b", borderColor: "rgba(99, 255, 91, 0.45)" } }}>
                                                             <LaunchIcon fontSize="small" />
                                                         </Box>
-                                                    ) : (
-                                                        <Box component="span" aria-label={`Demo no disponible de ${project.name}`} sx={{ width: 36, height: 36, borderRadius: 2, display: "grid", placeItems: "center", color: "rgba(255, 255, 255, 0.25)", backgroundColor: "rgba(0, 0, 0, 0.38)", border: "1px solid rgba(255, 255, 255, 0.04)", cursor: "not-allowed" }}>
-                                                            <LaunchIcon fontSize="small" />
-                                                        </Box>
-                                                    )}
-                                                </Tooltip>
+                                                    </Tooltip>
+                                                )}
                                                 <Tooltip
                                                     title={project.githubTooltip || (project.githubUrl ? "Ver código fuente" : "Repositorio no disponible")}
                                                     placement="top"
@@ -237,20 +232,6 @@ export default function MyWork() {
                                         <Typography sx={{ color: "secondary.main", marginBottom: 2, lineHeight: 1.7, whiteSpace: "pre-line" }}>
                                             {project.description}
                                         </Typography>
-
-                                        {project.credentialsRequest && (
-                                            <Box sx={{ display: "flex", flexDirection: "column", gap: 0.5, mt: 1.5, mb: 2 }}>
-                                                <Box sx={{ display: "flex", alignItems: "center", gap: 0.75, color: "#63ff5b" }}>
-                                                    <VpnKeyIcon sx={{ fontSize: 18 }} />
-                                                    <Typography sx={{ fontSize: 16, fontWeight: 700, color: "primary.main" }}>
-                                                        Acceso Demo:
-                                                    </Typography>
-                                                </Box>
-                                                <Typography sx={{ color: "secondary.main", fontSize: 14, lineHeight: 1.6, fontStyle: "italic" }}>
-                                                    Demo disponible bajo solicitud. Por favor, solicita las credenciales de acceso para explorar el sistema.
-                                                </Typography>
-                                            </Box>
-                                        )}
 
                                         <Box sx={{ mt: "auto", display: "flex", flexDirection: "column", gap: 2 }}>
                                             <Box sx={{ display: "flex", flexWrap: "wrap", gap: 1 }}>

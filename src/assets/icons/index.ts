@@ -3,6 +3,7 @@ export { default as FigmaIcon } from "./Figma";
 export { default as GitIcon } from "./Git";
 export { default as GithubIcon } from "./Github";
 export { default as JavaIcon } from "./Java";
+export { default as NestJSIcon } from "./NestJS";
 export { default as NextJsIcon } from "./Nextjs";
 export { default as PostgresIcon } from "./Postgres";
 export { default as PostmanIcon } from "./Postman";
