@@ -28,7 +28,7 @@ export async function generateMetadata({ params }: ProjectPageProps): Promise<Me
         openGraph: {
             title: `${project.name} | Jesús Paz`,
             description: project.description,
-            url: `https://yisusdynamics.cloud/proyectos/${project.slug}`,
+            url: `https://jesus-paz-portafolio.vercel.app/proyectos/${project.slug}`,
             type: "article",
         },
     };

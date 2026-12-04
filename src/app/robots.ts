@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://yisusdynamics.cloud/sitemap.xml",
+    sitemap: "https://jesus-paz-portafolio.vercel.app/sitemap.xml",
   };
 }

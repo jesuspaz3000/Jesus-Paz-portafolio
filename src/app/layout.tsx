@@ -35,14 +35,14 @@ export const metadata: Metadata = {
   authors: [{ name: "Jesús Paz" }],
   creator: "Jesús Paz",
   publisher: "Jesús Paz",
-  metadataBase: new URL("https://yisusdynamics.cloud"),
+  metadataBase: new URL("https://jesus-paz-portafolio.vercel.app"),
   alternates: {
     canonical: "/",
   },
   openGraph: {
     title: "Jesús Paz | Portfolio - Fullstack Developer",
     description: "Portafolio profesional de Jesús Paz, Desarrollador Fullstack con experiencia en Spring Boot, NestJS, Express y React.",
-    url: "https://yisusdynamics.cloud",
+    url: "https://jesus-paz-portafolio.vercel.app",
     siteName: "Jesús Paz Portfolio",
     locale: "es_PE",
     type: "website",
