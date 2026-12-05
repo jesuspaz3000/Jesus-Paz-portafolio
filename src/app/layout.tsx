@@ -3,6 +3,7 @@ import { Roboto } from "next/font/google";
 import "./globals.css";
 import { AppRouterCacheProvider } from "@mui/material-nextjs/v15-appRouter";
 import ThemeRegistry from "@/providers/ThemeRegistry";
+import { Analytics } from "@vercel/analytics/next";
 
 const roboto = Roboto({
   weight: ['300', '400', '500', '700'],
@@ -66,6 +67,7 @@ export default function RootLayout({
             {children}
           </ThemeRegistry>
         </AppRouterCacheProvider>
+        <Analytics />
       </body>
     </html>
   );
