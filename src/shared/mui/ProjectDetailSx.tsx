@@ -224,11 +224,8 @@ export const screenshotSwiperStyles: SxProps<Theme> = {
     width: "100%",
     position: "relative",
     "& .swiper": {
-        overflow: "visible !important",
+        overflow: "hidden",
         paddingBottom: "52px",
-    },
-    "& .swiper-wrapper": {
-        overflow: "visible !important",
     },
     "& .swiper-slide": {
         height: "auto",
@@ -252,8 +249,8 @@ export const screenshotSwiperStyles: SxProps<Theme> = {
         boxShadow: "0 4px 20px rgba(0, 0, 0, 0.3)",
         "&::after": { display: "none" },
     },
-    "& .swiper-button-prev": { left: { md: "-10px", lg: "-28px" } },
-    "& .swiper-button-next": { right: { md: "-10px", lg: "-28px" } },
+    "& .swiper-button-prev": { left: 12 },
+    "& .swiper-button-next": { right: 12 },
     "& .swiper-button-prev svg, & .swiper-button-next svg": {
         width: 18,
         height: 18,

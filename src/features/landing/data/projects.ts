@@ -96,6 +96,8 @@ export const projects: Project[] = [
         logo: "/logo/logo-shopify-erp.svg",
         logoFullSize: true,
         noGrid: true,
+        hasDetailPage: false,
+        comingSoon: true,
     },
     {
         slug: "chambapro",
