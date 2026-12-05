@@ -158,6 +158,7 @@ export const projects: Project[] = [
             "VetGest es un ERP full-stack para clínicas veterinarias construido de punta a punta como proyecto personal: diseño del esquema de base de datos, backend, frontend, seguridad, infraestructura de despliegue y puesta en producción.",
             "El sistema centraliza la operación completa de una clínica: agenda de citas, historia clínica unificada por mascota, vacunación y desparasitación con descuento automático de inventario, cirugías con validación de disponibilidad de personal, hospitalización con control de jaulas y evoluciones clínicas, y un módulo de ventas tipo POS con facturación, pagos parciales, notas de crédito y generación de recibos en PDF.",
             "Todo el acceso está protegido con autenticación JWT (access + refresh token en cookie HttpOnly) y un esquema de roles y permisos granular (RBAC) verificado tanto en el backend como en la interfaz.",
+            "El backend cuenta con una suite de pruebas automatizadas basada en riesgo (JUnit 5, Mockito y MockMvc) que cubre citas, ventas e inventario, seguridad y RBAC, y se ejecuta en cada push con GitHub Actions. La API está documentada con Swagger y el sistema está desplegado en producción con una demo en vivo.",
         ],
         highlights: [
             "Esquema de base de datos relacional con 40 tablas, diseñado primero en DBML antes de escribir una sola línea de backend.",
@@ -166,12 +167,16 @@ export const projects: Project[] = [
             "Autenticación JWT con refresh token rotativo, blacklist en Redis y control de acceso por permisos granulares (no solo por rol).",
             "Reglas de negocio reales: bloqueo de sobreventa concurrente en facturación, choque de horarios para cirugías, doble admisión en hospitalización, y descuento de stock al aplicar vacunas o desparasitantes.",
             "Despliegue containerizado con Docker Compose (backend, frontend, PostgreSQL y Redis) detrás de Nginx como reverse proxy con TLS.",
+            "Pruebas unitarias y de controladores (JUnit 5, Mockito, MockMvc y AssertJ) priorizadas por riesgo: choques de horario, descuento de stock FEFO, sobreventa, tokens revocados y protección de roles del sistema.",
+            "Integración continua con GitHub Actions que ejecuta la suite del backend en cada push y pull request, y recibos de venta en PDF generados con OpenPDF.",
         ],
         tags: ["Next.js", "Spring Boot", "Proyecto Personal"],
-        techStack: ["nextjs", "mui", "java", "springboot", "postgres", "redis", "docker", "nginx"],
+        techStack: ["nextjs", "mui", "java", "springboot", "postgres", "redis", "docker", "nginx", "github"],
         metric: "Desarrollo Full-Stack & Control de Roles (RBAC)",
         gradient: "#ffffff",
         githubUrl: "https://github.com/jesuspaz3000/veterinary-clinic.git",
+        demoUrl: "https://veterinaria.yisusdynamics.cloud/",
+        demoTooltip: "Demo en vivo (acceso bajo solicitud de credenciales)",
         logo: "/logo/logo-gestion-veterinaria.png",
         noGrid: true,
         logoFullSize: true,
@@ -183,9 +188,19 @@ export const projects: Project[] = [
         },
         screenshots: [
             {
+                src: "/image/gestion-veterinaria/login.png",
+                alt: "Pantalla de inicio de sesión de VetGest",
+                caption: "Inicio de sesión con JWT y modo claro/oscuro",
+            },
+            {
                 src: "/image/gestion-veterinaria/dashboard.png",
                 alt: "Dashboard con KPIs y gráficos de VetGest",
                 caption: "Dashboard con métricas y gráficos en tiempo real",
+            },
+            {
+                src: "/image/gestion-veterinaria/dashboard-oscuro.png",
+                alt: "Dashboard de VetGest en modo oscuro",
+                caption: "Dashboard en modo oscuro",
             },
             {
                 src: "/image/gestion-veterinaria/agenda-citas.png",
@@ -193,14 +208,34 @@ export const projects: Project[] = [
                 caption: "Agenda semanal de citas por veterinario",
             },
             {
+                src: "/image/gestion-veterinaria/horarios.png",
+                alt: "Horarios semanales del personal en VetGest",
+                caption: "Horarios semanales del personal",
+            },
+            {
                 src: "/image/gestion-veterinaria/historial-clinico.png",
                 alt: "Historial clínico unificado de una mascota en VetGest",
                 caption: "Historial clínico unificado por mascota",
             },
             {
+                src: "/image/gestion-veterinaria/vacunaciones.png",
+                alt: "Control de vacunación en VetGest",
+                caption: "Vacunación con lotes y próximas dosis",
+            },
+            {
+                src: "/image/gestion-veterinaria/cirugias.png",
+                alt: "Módulo de cirugías de VetGest",
+                caption: "Cirugías con cirujano, asistente y duración",
+            },
+            {
                 src: "/image/gestion-veterinaria/modulo-ventas.png",
                 alt: "Módulo de ventas / facturación de VetGest",
                 caption: "Ventas y facturación tipo POS",
+            },
+            {
+                src: "/image/gestion-veterinaria/recibo-pdf.png",
+                alt: "Boleta de venta en PDF generada por VetGest",
+                caption: "Boleta de venta en PDF generada con OpenPDF",
             },
             {
                 src: "/image/gestion-veterinaria/kardex.png",
@@ -218,6 +253,11 @@ export const projects: Project[] = [
                 caption: "Formulario de creación con presentaciones dinámicas",
             },
             {
+                src: "/image/gestion-veterinaria/usuarios.png",
+                alt: "Gestión de usuarios en VetGest",
+                caption: "Usuarios del sistema y sus roles",
+            },
+            {
                 src: "/image/gestion-veterinaria/roles.png",
                 alt: "Gestión de roles en VetGest",
                 caption: "Gestión de roles del sistema",
@@ -231,6 +271,11 @@ export const projects: Project[] = [
                 src: "/image/gestion-veterinaria/responsive.png",
                 alt: "Vista responsive en móvil de una tabla de VetGest",
                 caption: "Tablas responsivas: tarjetas en móvil",
+            },
+            {
+                src: "/image/gestion-veterinaria/swagger.png",
+                alt: "Documentación Swagger de la API de VetGest",
+                caption: "API REST documentada con Swagger (OpenAPI 3.1)",
             },
         ],
     },

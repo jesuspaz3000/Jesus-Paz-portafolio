@@ -228,6 +228,9 @@ export const screenshotSwiperStyles: SxProps<Theme> = {
         paddingBottom: "52px",
     },
     "& .swiper-slide": {
+        // border-box: el borde de 1px entra en el ancho que calcula Swiper; si no, cada slide
+        // suma 2px y las últimas se desplazan y se cortan en el borde derecho del carrusel
+        boxSizing: "border-box",
         height: "auto",
         borderRadius: 3,
         overflow: "hidden",
@@ -240,9 +243,10 @@ export const screenshotSwiperStyles: SxProps<Theme> = {
         width: 42,
         height: 42,
         borderRadius: "50%",
-        color: "primary.main",
-        backgroundColor: "rgba(255, 255, 255, 0.08)",
-        border: "1px solid rgba(255, 255, 255, 0.14)",
+        // Fondo oscuro sólido para que se vean igual sobre capturas claras u oscuras
+        color: "#ffffff",
+        backgroundColor: "rgba(0, 0, 0, 0.65)",
+        border: "1px solid rgba(255, 255, 255, 0.2)",
         backdropFilter: "blur(10px)",
         transition: "all 0.25s ease",
         display: { xs: "none", md: "flex" },
@@ -258,7 +262,7 @@ export const screenshotSwiperStyles: SxProps<Theme> = {
     "& .swiper-button-prev:hover, & .swiper-button-next:hover": {
         color: "#63ff5b",
         borderColor: "rgba(99, 255, 91, 0.45)",
-        backgroundColor: "rgba(57, 255, 20, 0.06)",
+        backgroundColor: "rgba(0, 0, 0, 0.8)",
         boxShadow: "0 0 16px rgba(99, 255, 91, 0.25)",
     },
     "& .swiper-pagination-bullet": {

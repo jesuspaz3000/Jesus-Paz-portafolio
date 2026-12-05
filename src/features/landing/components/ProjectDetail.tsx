@@ -408,7 +408,8 @@ export default function ProjectDetail({ project }: ProjectDetailProps) {
                                     spaceBetween={20}
                                     slidesPerView={1}
                                     breakpoints={{
-                                        768: { slidesPerView: 2, spaceBetween: 20 },
+                                        600: { slidesPerView: 2, spaceBetween: 20 },
+                                        1024: { slidesPerView: 3, spaceBetween: 20 },
                                     }}
                                 >
                                     {project.screenshots!.map((shot, index) => (
@@ -417,8 +418,8 @@ export default function ProjectDetail({ project }: ProjectDetailProps) {
                                                 src={shot.src}
                                                 alt={shot.alt}
                                                 fill
-                                                sizes="(max-width: 768px) 100vw, 50vw"
-                                                style={{ objectFit: "cover" }}
+                                                sizes="(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                                                style={{ objectFit: "cover", objectPosition: "top center" }}
                                             />
                                             <Tooltip title="Ver imagen completa" placement="top" arrow>
                                                 <IconButton
